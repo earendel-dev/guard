@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily Guard maintenance
+[Timer]
+OnCalendar=*-*-* 13:20:00
+Persistent=true
+RandomizedDelaySec=5m
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,9 @@
+{
+  "id": "android-posture", "version": "0.3.0", "api": 1,
+  "entry": "analyze.py", "permissions": ["ipc.input", "ipc.output", "scratch.private.write"],
+  "input_limit_bytes": 16777216, "output_limit_bytes": 1048576,
+  "timeout_seconds": 15, "network": false,
+  "isolation": "Linux namespace/seccomp/rlimit profile when enrolled; trusted process only on Windows, reported explicitly",
+  "memory_limit_mib": 256, "cpu_limit_seconds": 10, "scratch_limit_bytes": 8388608,
+  "license": "AGPL-3.0-only"
+}

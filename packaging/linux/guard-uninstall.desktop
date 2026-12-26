@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Remove Guard and local data
+Name[ru]=@setup_5@ Guard @setup_25@
+Exec=/usr/bin/python3 -I /opt/guard/uninstall.py
+Terminal=true
+Categories=System;Security;

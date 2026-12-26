@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=guard
+Comment=Interface for mobile-device inspection tools — development alpha
+Exec=/usr/bin/guard
+Terminal=false
+Categories=System;Security;

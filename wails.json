@@ -1,0 +1,13 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "guard",
+  "outputfilename": "guard",
+  "frontend:dir": "ui",
+  "frontend:install": "npm ci --ignore-scripts",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "build:tags": "desktop",
+  "author": {"name":"guard contributors"},
+  "info": {"productName":"guard", "productVersion":"0.1.0", "comments":"ALPHA / NOT FOR PRODUCTION"}
+}

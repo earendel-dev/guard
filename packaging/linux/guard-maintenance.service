@@ -1,0 +1,9 @@
+[Unit]
+Description=Verify Guard releases and refresh official mobile analysis data
+ConditionPathExists=%h/.local/share/guard/managed-updates
+[Service]
+Type=oneshot
+ExecStart=/opt/guard/guard-maintain --if-due
+TimeoutStartSec=40min
+UMask=0077
+StandardOutput=null

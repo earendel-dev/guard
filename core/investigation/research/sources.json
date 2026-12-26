@@ -1,0 +1,949 @@
+[
+  {
+    "id": "zimperium",
+    "repository": "Zimperium/IOC",
+    "revision": "679fba958fbdd1ffb40dd3fd4d5865f77abff4b4",
+    "published": "2026-12-17T15:10:00Z",
+    "checked": "2026-12-18",
+    "sha256": "2f10930e1c18a6e3ee37629b116e31bf067d872ca70997aa9cd38480949779ee",
+    "count": 110062,
+    "inputs": [
+      {
+        "path": "2024-07-OTP-Stealer/apks.csv",
+        "sha256": "2b9e08e7ad99303e9a45e363c1bf0e7e33b096a560f6998e93c54e1ec4625d1c",
+        "hashes": 106025
+      },
+      {
+        "path": "2024-09-Gigabud/apks.csv",
+        "sha256": "f854408e1ccc62a9ca01306b6c7f5c316cc355c638003739a18a7a3a58725bdf",
+        "hashes": 18
+      },
+      {
+        "path": "2024-10-Necro.N/apks.csv",
+        "sha256": "0792e950177a1714a37a8690ee1a78c625de24a5d5694d58c29cc333bb4be4fc",
+        "hashes": 37
+      },
+      {
+        "path": "2024-10-TrickMo/apks.csv",
+        "sha256": "2d03e97f07d1b074be1bf3fef448c8d712062d31f56e2ab668d5046f350f1bae",
+        "hashes": 59
+      },
+      {
+        "path": "2024-12-AppLite/apks.csv",
+        "sha256": "ce13b10d754cb8d7e9adb92454196476553b6d61ebd0bc5581e3e16a50ab6f43",
+        "hashes": 188
+      },
+      {
+        "path": "2025-01-DoNot/apks.csv",
+        "sha256": "da2065157a2eb04164a160e0a571d8d51f1fd9dc839322e1cd79f72920d727a0",
+        "hashes": 17
+      },
+      {
+        "path": "2025-01-Fake-SBI-Rewards/apks.csv",
+        "sha256": "04774d5075264e898d144be5cf44031c42a29e938f3b4d0dab8c25b82cefcad0",
+        "hashes": 87
+      },
+      {
+        "path": "2025-02-FatBoyPanel/apks.csv",
+        "sha256": "cf0d9048c3a9d041a187a7850396e375e96230dcc9afd9f59ee7ff80cc1cf4a0",
+        "hashes": 891
+      },
+      {
+        "path": "2025-04-Crocodilus/apks.csv",
+        "sha256": "a0c886463c1cbebff2a98a33d498e47c9f06b82fa9460d1b6fb8c1aa411b4992",
+        "hashes": 42
+      },
+      {
+        "path": "2025-07-DoubleTrouble/apks.csv",
+        "sha256": "f3c0ea0ad9dddf2866911188cd8b5f34b2c74ae7892a20a33f2a3e85cdc378f5",
+        "hashes": 34
+      },
+      {
+        "path": "2025-07-Konfety/apks.csv",
+        "sha256": "624b7913161ec29e109dd27df3848771b814b409fea80a143824c8b7a0bf4f25",
+        "hashes": 26
+      },
+      {
+        "path": "2025-07-SarangTrap/apks.csv",
+        "sha256": "703e6f9a9c8e8244fb144c98257c4cf6b1a50137a409c18b4d952888ae21d3e5",
+        "hashes": 0
+      },
+      {
+        "path": "2025-08-Hookv3/apks.csv",
+        "sha256": "51cb3ccdf6163dee34f2b7ea35f278461772c346ff4d708e90e9e6506823572b",
+        "hashes": 9
+      },
+      {
+        "path": "2025-08-Lazarus/apks.csv",
+        "sha256": "9b4d0098dc530766f94e86b26b999692602af86e19a79e76286c024ef68350b2",
+        "hashes": 47
+      },
+      {
+        "path": "2025-08-PhantomCard/apks.csv",
+        "sha256": "c73a88c706be38eb00d85e0cd4f1da9b9c1dd865e3eb34ecca79c375985a1c7c",
+        "hashes": 8
+      },
+      {
+        "path": "2025-08-PlayPraetors/apks.csv",
+        "sha256": "fd5e6d0d8a2dd43cfbeb4d290037115f76522a82fb24a4c110e21fb5966b5d56",
+        "hashes": 116
+      },
+      {
+        "path": "2025-10-ClayRat/apks.csv",
+        "sha256": "b6fa83199692d256350ff748c019f55c105c6951670a90983e8ea633f8564225",
+        "hashes": 662
+      },
+      {
+        "path": "2025-10-NFCStealer/apks.csv",
+        "sha256": "73f64264d6c62eb099a676b594216151825726d2d64027df1b5d7b6c9fc2dd06",
+        "hashes": 0
+      },
+      {
+        "path": "2025-11-FantasyHUB/apks.csv",
+        "sha256": "9e9d2e0fc99e04247e9f37ba8972c123641e9cae3807e7e9eee7d56b3f89e3d1",
+        "hashes": 145
+      },
+      {
+        "path": "2025-12-ClayRatv3/apks.csv",
+        "sha256": "5b781404fd996e477f6335b30615b19e29ca95f2ebba99744ee744cc957c6543",
+        "hashes": 715
+      },
+      {
+        "path": "2025-12-DroidLock/apks.csv",
+        "sha256": "827f3cde5c3dc239266d31eca144332706202c68e9c02abcc610a72ae333b342",
+        "hashes": 20
+      },
+      {
+        "path": "2026-01-ArsinkRAT/apks.csv",
+        "sha256": "9bcbaefa166e552a54ecf5b442676ad9dd9edfefeb560fd332e55f4a2a503171",
+        "hashes": 0
+      },
+      {
+        "path": "2026-03-Oblivion-RAT/apks.csv",
+        "sha256": "51240598a9a8da5b8617f3dffd2da4e7935df435bb8845d13ef3b5fdbdc9a775",
+        "hashes": 45
+      },
+      {
+        "path": "2026-03-PixRevolution/apks.csv",
+        "sha256": "0c2fb1b44653aa92530c943bd869afb387fff123b7ff606f5ad4d8f451b3d29b",
+        "hashes": 14
+      },
+      {
+        "path": "2026-03-TaxiSpyRat/apks.csv",
+        "sha256": "18fa671dbec918babd1bf7671aee472ce2ecb15928e96c994e27cdc0b5306d7b",
+        "hashes": 0
+      },
+      {
+        "path": "2026-04-Multiple-Bankers/astrinox-apks.csv",
+        "sha256": "62629ffe00ea4307a33fc64dc7a336e17f4edbb5fdd31a10e5a5795925d7fb4f",
+        "hashes": 69
+      },
+      {
+        "path": "2026-04-Multiple-Bankers/masive-apks.csv",
+        "sha256": "c46b1c017237bdd0f4e71869782c9890d40b3849a59b326a107c2e41adcad0fb",
+        "hashes": 40
+      },
+      {
+        "path": "2026-04-Multiple-Bankers/recruitRat-apks.csv",
+        "sha256": "35d9b82530f36b1ccf445af8cfdb5bee94080f37981fd1420a28623444a27263",
+        "hashes": 26
+      },
+      {
+        "path": "2026-04-Multiple-Bankers/saferRat-apks.csv",
+        "sha256": "9f6b76ec31b58154205f18035e4b49cef890e9f7cd6e76a4ca21279b4684c52a",
+        "hashes": 103
+      },
+      {
+        "path": "2026-05-CarrierBillingFraud/apks.csv",
+        "sha256": "c1e9dd0cf1b26eac65e11b6a2071ae14016c1c189053c256d6b186106c8005f6",
+        "hashes": 0
+      },
+      {
+        "path": "2026-06-Rokarolla/apks.csv",
+        "sha256": "ef0219a64a41c78c8c71ef0bb8e5fabfbb86a9455fcd74ba43d7a445e2371a79",
+        "hashes": 40
+      },
+      {
+        "path": "2026-07-GoldPickaxe/apks.csv",
+        "sha256": "b680fde02e340e76ec7b689eed190728dd444a8a3b5d1f1ee4f7960b21e87b4c",
+        "hashes": 20
+      },
+      {
+        "path": "2026-07-RedWing/apks.csv",
+        "sha256": "669b8f8ca247d0bebc0e83ba0c22a9ad7c92bef0894cc9a549ca1872decd6f59",
+        "hashes": 103
+      },
+      {
+        "path": "2026-08-ToxicPanda/apks.csv",
+        "sha256": "7cbd5e02470e0e9155a427fb5aefaf7b4e548098421651dadcd08278041e44ce",
+        "hashes": 102
+      },
+      {
+        "path": "2026-09-MantaxOtax/apks.csv",
+        "sha256": "4be119912fa947d7c53070f5038a73eb2a4d1753165de0510cb31a125a163411",
+        "hashes": 192
+      },
+      {
+        "path": "2026-09-RatHat/apks.csv",
+        "sha256": "40ce63ba78046fc98974aaa72c2ffb0194da985af4afb10d742f063a0f7786f1",
+        "hashes": 162
+      }
+    ]
+  },
+  {
+    "id": "talos",
+    "repository": "Cisco-Talos/IOCs",
+    "revision": "2d8f2e0b47c399c882ef6a94cd38154deba607e3",
+    "published": "2026-12-11T15:34:27Z",
+    "checked": "2026-12-18",
+    "sha256": "42e6ac4fe58cf1ca0d626b5172c1b42a2734a5db579fbfe4c67c6acc14a099d1",
+    "count": 6968,
+    "inputs": [
+      {
+        "path": "2022/04/haskers-gang-zingostealer.txt",
+        "sha256": "e6f0c02db80670dcd5867f6aa882db0532d38f71ea760f60892d7e24c7b23a60",
+        "hashes": 349
+      },
+      {
+        "path": "2022/05/mustang-panda.txt",
+        "sha256": "eb1de963b3f9b460be717ae4b42c3e33c8bb8f311b53cd6b8f09b6aa1e1afbd4",
+        "hashes": 128
+      },
+      {
+        "path": "2022/06/avoslocker-new-arsenal.txt",
+        "sha256": "902ecdbe31652d9dd58ce3b55e2329241392174b5fcf437b1e034c75d2a89ba3",
+        "hashes": 14
+      },
+      {
+        "path": "2022/07/attackers-target-ukraine-using-gomet.txt",
+        "sha256": "4b179307cc8c6503650f55376dd97a8ad66da19ef0d40e86a901d55b7b0f9b8f",
+        "hashes": 2
+      },
+      {
+        "path": "2022/07/transparent-tribe-targets-education.txt",
+        "sha256": "1d6f536c5938dc44fe728efdb58ae9908467adf4fca61fdc1df829b0c94b2a71",
+        "hashes": 16
+      },
+      {
+        "path": "2022/08/dark-utilities.txt",
+        "sha256": "5171b96ce7e015c9594702a4cc374755d9179b35cd0c3806a4ab435dae384f45",
+        "hashes": 52
+      },
+      {
+        "path": "2022/08/manjusaka-offensive-framework.txt",
+        "sha256": "4f71bfd256f2f8fe267f46ecb1b667f11ed67a386aabff08e6e77db68ad4561b",
+        "hashes": 9
+      },
+      {
+        "path": "2022/08/modernloader-delivers-multiple-stealers.txt",
+        "sha256": "fc43b123c821cb7d84fa322d6b86c37defc700ef054639eb9b0f888990f92a64",
+        "hashes": 50
+      },
+      {
+        "path": "2022/08/recent-cyber-attack.txt",
+        "sha256": "75dfd12b5f98eabdc7190f04404b2df95c75332a754345d4fdcdf2695eaa16e8",
+        "hashes": 10
+      },
+      {
+        "path": "2022/09/gamaredon-apt-targets-ukrainian-agencies.txt",
+        "sha256": "b8aab66a185e7e1d2a83871579b5d20dd0d65831e86647ae7e08fc269e1541c7",
+        "hashes": 13
+      },
+      {
+        "path": "2022/09/lazarus-three-rats.txt",
+        "sha256": "1272cf46d57a9945882908b103a550ac6b3d34465f2d53e76b398fa233e8d85b",
+        "hashes": 15
+      },
+      {
+        "path": "2022/09/new-campaign-uses-government-union.txt",
+        "sha256": "be07beee871e6c546841370fc0b6799d593b6dacd6d1f774acf540383026bddd",
+        "hashes": 12
+      },
+      {
+        "path": "2022/09/threat-advisory-exchange-server-vulns.txt",
+        "sha256": "2160835c7d836515eb6695fba6147ee2397367e6c3452e432254e74084c8de0e",
+        "hashes": 0
+      },
+      {
+        "path": "2022/10/alchimist-offensive-framework.txt",
+        "sha256": "2a5e366a2a6aa7568f05a1a60a6d19cb060455a27461955ac67135aa1e09abb2",
+        "hashes": 23
+      },
+      {
+        "path": "2022/11/Emotet_contacted_URLs.txt",
+        "sha256": "eec8d2925bb810904904724a098c6843d1149f3e965655e7e1bd64dbb8aadbcf",
+        "hashes": 0
+      },
+      {
+        "path": "2022/11/Emotet_contacted_domains.txt",
+        "sha256": "3ad385d0a154e54d9345e4391eb41070ac18b9da4a6b5f9badab633df9fe91d6",
+        "hashes": 0
+      },
+      {
+        "path": "2022/11/Emotet_contacted_ips.txt",
+        "sha256": "1850715346ab00e0c92c1564fe1236f3543b1314bf346991dbee6242ec6960dd",
+        "hashes": 0
+      },
+      {
+        "path": "2022/11/Emotet_emails.txt",
+        "sha256": "6e65900de5800d402e50ada1a3504d4999e908d38267c75536b23796e2e854c8",
+        "hashes": 49
+      },
+      {
+        "path": "2022/11/Emotet_hashes.txt",
+        "sha256": "c11ecbd5e6fc84089e4300361e8e92597cd4fecb0cf4e59643b10ff58271fbb4",
+        "hashes": 2319
+      },
+      {
+        "path": "2022/11/Emotet_parents.txt",
+        "sha256": "93afb3cd11b567585b6952e6454422660f86726ed849a5771be6427cc7aacc64",
+        "hashes": 41
+      },
+      {
+        "path": "2022/11/get-a-loda-this.txt",
+        "sha256": "5d4586bbf18996665f67580665355b2258f4c76624c34706b75a5f84c3b82ad0",
+        "hashes": 4
+      },
+      {
+        "path": "2022/11/ipfs-abuse.txt",
+        "sha256": "43c0d8e55de1fe8a160f160fe71dd703b3bcd0df6c2ff2efe4a125353e4709fb",
+        "hashes": 27
+      },
+      {
+        "path": "2022/12/breaking_the_silence_truebot_activity.txt",
+        "sha256": "62e4b968d654d7ab840c27c1a1584fbe5a688df1f8f2590131f8795002574d32",
+        "hashes": 20
+      },
+      {
+        "path": "2022/12/xlling-in-excel-malicious-add-ins.txt",
+        "sha256": "8e4f3f5364b3a24b6d08c86ed0215de85ff216f8d8466a0840b40199c3923744",
+        "hashes": 0
+      },
+      {
+        "path": "2023/01/following-the-lnk-metadata-trail.txt",
+        "sha256": "ed9cb3c1cf10ffd55c3c9736aba7a2e90bcc8b66abf613e180e8edacf7a7b34c",
+        "hashes": 34
+      },
+      {
+        "path": "2023/02/new-mortalkombat-ransomware-and-laplas-clipper-malware-threats.txt",
+        "sha256": "ff88e4b9e18bbb3159e003fff0562c254bbd579f254ab575b25590959f560793",
+        "hashes": 6
+      },
+      {
+        "path": "2023/03/3cx-softphone-supply-chain-compromise.txt",
+        "sha256": "13294cdb6c7010bdc785b3f75e6f18daefd207403232dc4f7ff1b99d866cacb2",
+        "hashes": 19
+      },
+      {
+        "path": "2023/03/YoroTrooper.txt",
+        "sha256": "9b77929a7303502cc580331fb4e86f699bab9326284c8b6ef8a646a13063e1e3",
+        "hashes": 62
+      },
+      {
+        "path": "2023/03/emotet-switches-to-onenote.txt",
+        "sha256": "e5bdbfbb00352a920e9fd792802f2e22a78aacbcf2ed3b1d1f04c32a24b98d80",
+        "hashes": 10
+      },
+      {
+        "path": "2023/03/prometei-botnet-improves.txt",
+        "sha256": "c633d8c3fe4011c14304e6229ed992edadaf0c366666d5029f7b3d5e6ea80f95",
+        "hashes": 44
+      },
+      {
+        "path": "2023/04/new-phishing-as-a-service-tool-greatness-already-seen-in-the-wild.txt",
+        "sha256": "2171983d6a1fcd01286e5087feeafdc27d18669c0e80c93ddf77f8715125a65e",
+        "hashes": 281
+      },
+      {
+        "path": "2023/04/typhon-reborn-v2-features-enhanced-anti-analysis.txt",
+        "sha256": "622031be9e6caae5c242c28ed98950e2e977fbb074dabd8f554da58170c6bb54",
+        "hashes": 11
+      },
+      {
+        "path": "2023/05/mercenary-intellexa-predator.txt",
+        "sha256": "9a9328a0335126e95592eb4281d1b0605f83149844967c42cfc8a6a41a432c87",
+        "hashes": 1
+      },
+      {
+        "path": "2023/05/new-horabot-targets-americas.txt",
+        "sha256": "d39d11944096f07a8b13504efe1e13604192edb3ec0eef5b15b69826c20926a9",
+        "hashes": 11
+      },
+      {
+        "path": "2023/05/ra-group-ransomware.txt",
+        "sha256": "4be401489cec346ed227f95725a47e970d7b4c3ff33fc612a0eb296a2b78ac63",
+        "hashes": 1
+      },
+      {
+        "path": "2023/07/malicious-campaigns-target-entities-in-ukraine-poland.txt",
+        "sha256": "e0c09cfd1e36a56030d221e512951376dde8387799c0936b772a3248474cafcc",
+        "hashes": 52
+      },
+      {
+        "path": "2023/07/reddriverIOCs.txt",
+        "sha256": "09afb010ff60579f9b5698634d6d99b447d4c717fe9ff002bd50ec51e40e4391",
+        "hashes": 10
+      },
+      {
+        "path": "2023/08/lazarus-collectionrat.txt",
+        "sha256": "b1661d3892ae72b798d2ec9e941f71f42b9f15e3313f0a6fa58a5d8173987827",
+        "hashes": 5
+      },
+      {
+        "path": "2023/08/lazarus-quiterat.txt",
+        "sha256": "2f588243e6dc923e70d96ca59258ebf553b162a75fde245566afc2e0e96de254",
+        "hashes": 1
+      },
+      {
+        "path": "2023/08/new-threat-actor-using-yashma-ransomware.txt",
+        "sha256": "70d2267799425814ffdff704ae984c2975aa5c8f45ffaca9296bda6f8b76af5a",
+        "hashes": 1
+      },
+      {
+        "path": "2023/08/sapphirestealer-goes-open-source.txt",
+        "sha256": "146bb76645a6917a85c14d16678746c3dfa409b90f061378d5efb485415a05d9",
+        "hashes": 20
+      },
+      {
+        "path": "2023/09/cybercriminals-target-graphic-designers-with-gpu-miners.txt",
+        "sha256": "685336ae010523f5ecb056838240e2a04faa0144d8bca031128c3f7345e9780d",
+        "hashes": 20
+      },
+      {
+        "path": "2023/09/introducing-shrouded-snooper.txt",
+        "sha256": "6a2319a15626f20e373cc560fb7b7f68bec90ab3b288383adcddcb2505889859",
+        "hashes": 7
+      },
+      {
+        "path": "2023/10/arid-viper-mobile-spyware.txt",
+        "sha256": "c2080451586e9bfb3b03b08a1f9b8bac715c20ca5f286bead9338ce99f8d39a5",
+        "hashes": 15
+      },
+      {
+        "path": "2023/10/attributing-yorotrooper.txt",
+        "sha256": "18993659a01891375738b18f49c80cc35e46d61520aeb11c5d01e8c10459722d",
+        "hashes": 25
+      },
+      {
+        "path": "2023/10/qakbot-affiliated-actors-distribute-ransom.txt",
+        "sha256": "5679c52477e4edee3d30356e922d9f34cd0c304de1c5bde2dd5a258d1e0d05f6",
+        "hashes": 23
+      },
+      {
+        "path": "2023/11/Cisco-iOS-XE-IOCs.txt",
+        "sha256": "dbd18784d78708a3a17db67f0414c521c59bb55e1c91def63804ecd4cf755666",
+        "hashes": 0
+      },
+      {
+        "path": "2023/11/deep-dive-into-phobos-ransomware.txt",
+        "sha256": "2d3bd2bff8b737b183885ee9cfbf9253f47356487ab61521f16c3724a94769e3",
+        "hashes": 7
+      },
+      {
+        "path": "2023/11/google-forms-quiz-spam.txt",
+        "sha256": "22a13efcb93d68bd60ffb5de7888e65eb081c02b12c58f12e5f307931d9707e5",
+        "hashes": 0
+      },
+      {
+        "path": "2023/11/new-sugargh0st-rat.txt",
+        "sha256": "158442396e7063c38fff252f304d289b187ab9ca14b4d879a7ff8f67c06693b1",
+        "hashes": 21
+      },
+      {
+        "path": "2023/12/operation_blacksmith.txt",
+        "sha256": "a914452801f0aa04870f322ce9c44898a44311f19ead349f6a9edba60ae0dca2",
+        "hashes": 10
+      },
+      {
+        "path": "2024/01/new-zardoor-backdoor.txt",
+        "sha256": "05d9c957c4ba1aa0f1de103e5dcab6463de21c850554c2ac3ac76f40f5562b14",
+        "hashes": 20
+      },
+      {
+        "path": "2024/02/google-cloud-run-abuse.txt",
+        "sha256": "06f2ef953b4026583d155d8fb6a5390fc28459180259133532646b8cdbc2e5a6",
+        "hashes": 15
+      },
+      {
+        "path": "2024/02/timbrestealer-campaign-targets-mexican-users.txt",
+        "sha256": "423603b6806e2e8627b1fc4bb13c1f506c5516be66d96524e82d2ffcf70ed517",
+        "hashes": 63
+      },
+      {
+        "path": "2024/02/tinyturla-ng.txt",
+        "sha256": "d233a34992ab4a82a0576199b4ef828d4bf708c3075f080120f510d8ece76ebc",
+        "hashes": 5
+      },
+      {
+        "path": "2024/03/GhostSec-GhostLocker2-ransomware.txt",
+        "sha256": "d63d8219e7e040d998c8f52c08ea2501838d3bc8274d4f161bd599a188a40468",
+        "hashes": 4
+      },
+      {
+        "path": "2024/04/arcanedoor-new-espionage-focused-campaign-found-targeting-perimeter-network-devices.txt",
+        "sha256": "a96bd1da3884d3fb1a0127e8a8032ca823caa8849745d0ce67e06fe9c7e396a9",
+        "hashes": 0
+      },
+      {
+        "path": "2024/04/coralraider-targets-socialmedia-accounts.txt",
+        "sha256": "51b8a86d79c474e235608c3a1594ca6e396369546ac93fe0456b8f77040969e6",
+        "hashes": 20
+      },
+      {
+        "path": "2024/04/large-scale-brute-force-activity-targeting-vpns-ssh-services-with-commonly-used-login-credentials.txt",
+        "sha256": "3fba9437fc3f0faa4897d8d87bcb8ea5aeebb553df03802ea6a0efae5bf47c5b",
+        "hashes": 0
+      },
+      {
+        "path": "2024/04/offlrouter-virus-causes-upload-confidential-documents-to-virustotal.txt",
+        "sha256": "0fb90d0998f4ea6a817ce9341dc175c67bcf8cf0a85ffe595d00dc0adcf9e864",
+        "hashes": 5
+      },
+      {
+        "path": "2024/04/starry-addax.txt",
+        "sha256": "dc5a79d3aa4b8c323070b5e16de3832c4736f5fe01754e5103b522410fa1d584",
+        "hashes": 2
+      },
+      {
+        "path": "2024/04/victimology-using-three-information-stealers.txt",
+        "sha256": "aa358372e2787b9afffa3e8100bfa054361be9c72000b85e2f9968e6e5d0deb9",
+        "hashes": 35
+      },
+      {
+        "path": "2024/05/carnavalhiest.txt",
+        "sha256": "f08b1327044b85a0eb1bf3f20a4867e3b7a4f21469649e58a7bf749f203161ee",
+        "hashes": 39
+      },
+      {
+        "path": "2024/05/lilacsquid.txt",
+        "sha256": "c633481e9229885ebd01b567a8fced3a350f0fc5c768a7627dc6cc7adf09cb27",
+        "hashes": 1
+      },
+      {
+        "path": "2024/06/cosmic-leopard.txt",
+        "sha256": "f4b07285771cdc78a21bd6674707793313f1fdf7bb638b3e094df88eb79010dc",
+        "hashes": 17
+      },
+      {
+        "path": "2024/06/darkgate-remote-template-injection.txt",
+        "sha256": "55a555cc92538c5b0b41bddfa579971d892d2a1522eb7b1d907c544fc67883dd",
+        "hashes": 686
+      },
+      {
+        "path": "2024/06/new-spicerat-sneakychef.txt",
+        "sha256": "f97241fea4e320753b65c06ce98ac368fb615e25c471107e355a8517cceb3fd9",
+        "hashes": 13
+      },
+      {
+        "path": "2024/06/sneakychef-sugargh0st-rat.txt",
+        "sha256": "74c49eeaecd41faf1970707a08cdc91af2a5e34a6aa1140120c6e54c56d66177",
+        "hashes": 145
+      },
+      {
+        "path": "2024/07/hidden-between-the-tags-insights-into-evasion-techniques-in-html-smuggling.txt",
+        "sha256": "e0de4fb875bc387a3f503e723494ecbefa8f38b8540ec7d69e1b9442d1a78639",
+        "hashes": 8
+      },
+      {
+        "path": "2024/08/chinese-hacking-group-apt41-compromised-taiwanese-government-affiliated-research-institute.txt",
+        "sha256": "b7b0a383d7334ebaadbdb20f8b0660182121e787145d66b8303e8227078baf67",
+        "hashes": 10
+      },
+      {
+        "path": "2024/08/detecting-evolving-threats-netsupport-rat.txt",
+        "sha256": "904b9b2fee4cfc53f507216ba4c97ac6882de34ccffb675c29567aa0be7abdec",
+        "hashes": 55
+      },
+      {
+        "path": "2024/08/moonpeak-infrastructure-north-korea.txt",
+        "sha256": "74fb189fed22b52be3c030e79d6ea3456cfebdd8825740645f3ea623f82ccb80",
+        "hashes": 25
+      },
+      {
+        "path": "2024/09/DragonRank, a Chinese-speaking SEO manipulator service provider.txt",
+        "sha256": "5be91fbd1921e18134be6d1ee56d99ddce269b2a6e8db6d89d0649de5250dd44",
+        "hashes": 0
+      },
+      {
+        "path": "2024/09/threat-actors-using-macropack.txt",
+        "sha256": "00d015bd6ba35d83a84d2d644524f1b6738bf8ab73035678d8a2193f9edd5ad7",
+        "hashes": 8
+      },
+      {
+        "path": "2024/10/Akira-ransomware-continues-to-evolve.txt",
+        "sha256": "dccb5e7b3ae67e7e9fc837b1142f4d0e9f6d4d281d7047de508cffe078b1d934",
+        "hashes": 37
+      },
+      {
+        "path": "2024/10/gophish-powerrat-dcrat.txt",
+        "sha256": "cfe4f7d2fc4240909bca52cc1c1d57935aa9744f9a8480af68867eaa76124803",
+        "hashes": 22
+      },
+      {
+        "path": "2024/10/highlighting-ta866-asylum-ambuscade.txt",
+        "sha256": "985269a403b7648a4c7c958f012d0a5484605d84a9fab6f0df2f771980fae2c8",
+        "hashes": 451
+      },
+      {
+        "path": "2024/10/threat-actor-believed-to-be-spreading-new-medusalocker-variant-since-2022.txt",
+        "sha256": "74eeff928c9ae4eb531da4551f11a9adf88a868c3f5b5bf7cc2f36306e781bcc",
+        "hashes": 19
+      },
+      {
+        "path": "2024/10/threat-actors-use-copyright-infringement-phishing-lure-to-deploy-infostealers.txt",
+        "sha256": "c785c4d5da3d4da511a3552d0b3f42f767430a81cf22877fad7214cf8580a8a0",
+        "hashes": 23
+      },
+      {
+        "path": "2024/10/uat-5647-romcom.txt",
+        "sha256": "4f9c42466affc5e21ac78a69ddfacebf246644877622cff0d5779c9492606021",
+        "hashes": 34
+      },
+      {
+        "path": "2024/10/warmcookie-analysis.txt",
+        "sha256": "2ed30e01f36cc0a47713fe8b204fbcab732855f2b8c617aeb2420807694578da",
+        "hashes": 153
+      },
+      {
+        "path": "2024/10/writing-a-bugsleep-c2-server.txt",
+        "sha256": "9bffdf9342e0f318e6e7292a5c7a291456c491bbde45ac24ed65d9f7e56f8312",
+        "hashes": 5
+      },
+      {
+        "path": "2024/11/emerging-interlock-ransomware.txt",
+        "sha256": "7072c9cbbd33d8d944440690c98b68395b8872f36d12a60f0ac3d76d12cce69b",
+        "hashes": 3
+      },
+      {
+        "path": "2024/11/new-pxa-stealer.txt",
+        "sha256": "52140de99adda989a7582891c642418b3cc954f70aec2d7b88b6a737f8088254",
+        "hashes": 7
+      },
+      {
+        "path": "2025/01/new-tornet-backdoor-campaign.txt",
+        "sha256": "b32584221d46463853fdcbc1ebf2cc5e55cab56258ec517a0597f07d7714e733",
+        "hashes": 23
+      },
+      {
+        "path": "2025/02/lotus-blossom-espionage-group.txt",
+        "sha256": "dc6e0eaad890e880b99995788ab845c9c1f7020397aa43697f6cdf04a4b9a82a",
+        "hashes": 37
+      },
+      {
+        "path": "2025/02/new-persistent-attacks-japan.txt",
+        "sha256": "f134c60b5a2e131e4d66026db9cc5a2bee9814b79f039d6e3022ee9353bfb057",
+        "hashes": 13
+      },
+      {
+        "path": "2025/02/online-marketplace-scams.txt",
+        "sha256": "1ec38022bd0b6fec67919836da2017a40d216b4c5c0620f0c06b60d9eba9708f",
+        "hashes": 0
+      },
+      {
+        "path": "2025/03/iocs_gamaredon_remcos.txt",
+        "sha256": "f2b23f8a60063659dc8c82716696af6190860af0739beb6cd34c1df324427fd0",
+        "hashes": 80
+      },
+      {
+        "path": "2025/03/uat-5918.txt",
+        "sha256": "8450774d1f28b3f4c47aca8d87ca20b79d28c59eb0fa21f39fadf98ced89b7cb",
+        "hashes": 29
+      },
+      {
+        "path": "2025/04/US-Toll-Road-SMS.txt",
+        "sha256": "85d3b65b9c2ed7859b682d5753256c2bd2f29c7eb740622b030199d484f9b79c",
+        "hashes": 0
+      },
+      {
+        "path": "2025/04/new_XorDDoS_controller_and_infrastructure.txt",
+        "sha256": "e0c175b2f6c49d3f1f6e5171067494f6b81621ca28d314949b9b3a626c1bf38b",
+        "hashes": 2
+      },
+      {
+        "path": "2025/04/toymaker.txt",
+        "sha256": "25a71117dd2eb0c49788143a7ff0bd904a5295331e100b0e90998693f458cc13",
+        "hashes": 8
+      },
+      {
+        "path": "2025/05/fake-AI-installers.txt",
+        "sha256": "ce6d195be45e7412223e014968de404cd6ec8d85b992d4d913fe2c332f192713",
+        "hashes": 8
+      },
+      {
+        "path": "2025/05/iocs_spam-campaign-abuses-rmm-tools.txt",
+        "sha256": "4c7f4a7e82f639b51be939fe4fc141a303a19b88310f4efb84a96d81ccae27ea",
+        "hashes": 25
+      },
+      {
+        "path": "2025/05/uat-6382.txt",
+        "sha256": "af01a1a334e05edf70c2c594b102d888824686eb504bf3e667eff39cf850efe3",
+        "hashes": 5
+      },
+      {
+        "path": "2025/06/pathwiper.txt",
+        "sha256": "5a96323ec0b62db589b07bee9a51ebb8bc5d93f164638ad17cc48a3bc6ae2c84",
+        "hashes": 1
+      },
+      {
+        "path": "2025/06/python-version-of-golangghost-rat.txt",
+        "sha256": "3bfb5614f59fa2937765ebc48027ba3d40be2ec54a207516d0a94407a4c901c8",
+        "hashes": 21
+      },
+      {
+        "path": "2025/07/maas-operation-using-emmenhtal-and-amadey.txt",
+        "sha256": "b7719af384b3b0e35057daec0adb6b3af43c380c6bbac23d2a470f6bb1c130e4",
+        "hashes": 6
+      },
+      {
+        "path": "2025/07/new-chaos-ransomware.txt",
+        "sha256": "2c5adcdbaaa93358a496245007c06467ddac8da864ab0bc302377680aab80388",
+        "hashes": 3
+      },
+      {
+        "path": "2025/07/using-llms-as-a-reverse-engineering-sidekick.txt",
+        "sha256": "29b7b941632e28dc75bfbb27cf4e2caea57d31cc113bfbab59d7801319a08a39",
+        "hashes": 1
+      },
+      {
+        "path": "2025/08/ps1bot-malvertising-campaign.txt",
+        "sha256": "fa7ebe9ec0db00cf23ddcbf40bf660194a27ee169fb1ee4c4fe16a4cb8328acb",
+        "hashes": 116
+      },
+      {
+        "path": "2025/08/ransomware-incidents-in-japan-during-the-first-half-of-2025.txt",
+        "sha256": "c39050d3b234a08ab997a1e1249e01617ff1d29b33c595aab966402fd0b33f9c",
+        "hashes": 4
+      },
+      {
+        "path": "2025/08/uat-7237.txt",
+        "sha256": "fcbfeb9d5a3c42c78cd301c5d27ae1a4a1a78ad30fc97e994d3d005b4668679d",
+        "hashes": 8
+      },
+      {
+        "path": "2025/09/how-rainyday-turian-and-a-new-plugx-variant-abuse-dll-search-order-hijacking.txt",
+        "sha256": "36bff4380cc907d5beae9bf6fb6362933b33446905fe63ed5a51d2ede62907a9",
+        "hashes": 23
+      },
+      {
+        "path": "2025/09/uat-8099-chinese-speaking-cybercrime-group-seo-fraud.txt",
+        "sha256": "df676823d661fd6726bfe4e7c456dca0da357fd83c704310bb4946b38ddd8685",
+        "hashes": 32
+      },
+      {
+        "path": "2025/10/beavertail-and-ottercookie.txt",
+        "sha256": "4a92f6516cde51c4b90b3f9218154d37c444115cd615406d6441d210e146868d",
+        "hashes": 13
+      },
+      {
+        "path": "2025/10/uncovering-qilin-attack-methods-exposed-through-multiple-cases.txt",
+        "sha256": "028f0dfebdea8f2c8bf1fe3fd693b75e6b367ea84844147f7fa7f566b90091ad",
+        "hashes": 11
+      },
+      {
+        "path": "2025/10/velociraptor-leveraged-in-ransomware-attacks.txt",
+        "sha256": "c6f52b6c2ad41da8444fef30cede05f9b604677860d1c0461d8f066b77839c94",
+        "hashes": 4
+      },
+      {
+        "path": "2025/11/kraken-ransomware-group.txt",
+        "sha256": "bcd5066156efa640220dcd9b820da47c1bdf414356edb6c3061a75a2edf099b5",
+        "hashes": 11
+      },
+      {
+        "path": "2025/12/byovd-loader-deadlock-ransomware.txt",
+        "sha256": "64ec02f25ccc4c3296fa8e9f68d99d8a977e3f669abb997900993e48f1d5c9e1",
+        "hashes": 5
+      },
+      {
+        "path": "2025/12/uat-9686.txt",
+        "sha256": "c9705b94c1b299e7273b1f96304b3013adfe38ed54ae25457a4f79c6537ce2b3",
+        "hashes": 3
+      },
+      {
+        "path": "2026/01/uat-7290.txt",
+        "sha256": "e0240c271acbdc4ea082b6eda71afcc0c58dd4badae92c729aa81efa1ac14aa6",
+        "hashes": 3
+      },
+      {
+        "path": "2026/01/uat-8099-new-persistence-mechanisms-and-regional-focus-keyword.txt",
+        "sha256": "a756146817a6bab0e8b7681d69bed0d18c1d7c4f2b532645128c97e5ee2494fc",
+        "hashes": 0
+      },
+      {
+        "path": "2026/01/uat-8099-new-persistence-mechanisms-and-regional-focus.txt",
+        "sha256": "85cdf8b78c55003abf0fc232c142159e5ced43e9c3568fb0b71518366902f83f",
+        "hashes": 34
+      },
+      {
+        "path": "2026/01/uat-8837.txt",
+        "sha256": "00b87eabdd4d5c90ce15c3b586bdb9c85f5b386d6020475018730d2d660b013c",
+        "hashes": 15
+      },
+      {
+        "path": "2026/02/knife-cutting-the-edge.txt",
+        "sha256": "35ef9fe2eed3100749e988426479a1724bc7fc0783c3f13166114f4c5af2b0bd",
+        "hashes": 0
+      },
+      {
+        "path": "2026/02/new-dohdoor-malware-campaign.txt",
+        "sha256": "93bf28aded771627d4707964ab4e29c965b19c00fc0b917d6a57c35150afe0a9",
+        "hashes": 7
+      },
+      {
+        "path": "2026/03/iran-middle-east.txt",
+        "sha256": "03717a4bc07aa20b7f3021f2fa2a72ecf82857c2d27b7aabfcfb7d7e44081f38",
+        "hashes": 26
+      },
+      {
+        "path": "2026/03/uat-9244.txt",
+        "sha256": "39fbc55a002e7e68605e6ad66b4c29e397f5cc488df0f442e2cd4540106d758e",
+        "hashes": 43
+      },
+      {
+        "path": "2026/04/axios_supply_chain_incident.txt",
+        "sha256": "026de937cceaa8191a841ed62bf587d02665593e0945dc3f012dc1f2ef2b4dc2",
+        "hashes": 5
+      },
+      {
+        "path": "2026/04/n8n-n8mare.txt",
+        "sha256": "747b5d170989551b8f899087b41d9cc829d3605842995a1cefdcf95ce8b29bf9",
+        "hashes": 2
+      },
+      {
+        "path": "2026/04/new-lua-based-malware-lucidrook.txt",
+        "sha256": "0a9faaac8e6fd004f36b64f0f69cd83931d06cf68a8f3ffb17ccf3da7eee467b",
+        "hashes": 0
+      },
+      {
+        "path": "2026/04/overview-of-ransomware-threats-in-japan.txt",
+        "sha256": "5ae3d2670344194db2db3a22bb190e7ae5d80a9e3fcdbdefb725f758f084fc07",
+        "hashes": 4
+      },
+      {
+        "path": "2026/04/powmix-botnet-targets-czech-workforce.txt",
+        "sha256": "aa65e80644449ee1356cfda45c293c8891ca84e9de913f738d6fe902fe367cdb",
+        "hashes": 33
+      },
+      {
+        "path": "2026/04/uat-10608.txt",
+        "sha256": "096bcb870c51658fc15a30c385de112a3e15136b74d1b2a88fc8a14ff458ebd6",
+        "hashes": 0
+      },
+      {
+        "path": "2026/04/weaponizing-saas-notification-pipelines.txt",
+        "sha256": "726fc17567bf78e74cd31f5553cdee90ef4bd0692cb303678ce90e4599b64024",
+        "hashes": 0
+      },
+      {
+        "path": "2026/05/cloudz-pheno-infostealer.txt",
+        "sha256": "76d3ff4c56593ce9388c0cf27210c82a6f11b7b48514ea303fde954364b2d06e",
+        "hashes": 0
+      },
+      {
+        "path": "2026/05/commodity_badiis.txt",
+        "sha256": "6a086d0c73cebc0fc4717de3ace78cd38361cdb6d27a91a5f399144175ac78f7",
+        "hashes": 151
+      },
+      {
+        "path": "2026/05/uat-8302.txt",
+        "sha256": "38cc611a7ab4e59946e54744240e8ce0f3ff285a2da9a930c217bb4236d91d5d",
+        "hashes": 20
+      },
+      {
+        "path": "2026/07/artoken-inside-an-eviltokens-affiliate-panel-targeting-microsoft-365.txt",
+        "sha256": "505bd7dfe8325c724aecf88fc8ba85084e0a30c8ae47011d94c527427986a916",
+        "hashes": 0
+      },
+      {
+        "path": "2026/07/chaos-msarat.txt",
+        "sha256": "81a629da809d7f6c76f56c6cff6022cb32e4e332a18de5729ac30928b5eb98d0",
+        "hashes": 0
+      },
+      {
+        "path": "2026/07/new-starland-rat-and-WLDR-implant-campaign.txt",
+        "sha256": "af756bf25110749ddcb27cea532c2fb4274e1f0945587b892cb559d38e34ac5a",
+        "hashes": 0
+      },
+      {
+        "path": "2026/07/uat-7810.txt",
+        "sha256": "36c9da7a2429e9c4cd5f3ddee758883892634f0071411e9e211e8f41bd1912b2",
+        "hashes": 76
+      },
+      {
+        "path": "2026/08/UAT-10147 deploys SPECTRE.txt",
+        "sha256": "d460ee7d215c24f6eac4ebb2b8aefe8ce11d8b5012a68ca2420517e4570597e5",
+        "hashes": 44
+      },
+      {
+        "path": "2026/08/UAT-10147 integrates agentic AI.txt",
+        "sha256": "f79f9aa57a136cbc2f50c68bec57073ec282739c233aefcf42bf1fc29c61e4fa",
+        "hashes": 12
+      },
+      {
+        "path": "2026/08/dissecting-the-jwr-phishing-framework.txt",
+        "sha256": "7b0730195d8a4f9741add7ea30165e49a15ac228b5dc413c467d5e5f14f562d3",
+        "hashes": 4
+      },
+      {
+        "path": "2026/09/clearfake-webdav-infection-chain.txt",
+        "sha256": "e06a8d67ff1702eb8c06262dfc4e7efd1d92f2e4fb58da2cdc406319c76a2e4a",
+        "hashes": 22
+      },
+      {
+        "path": "2026/09/clickfix-moves-into-the-browser.txt",
+        "sha256": "129cfe9a6ec4f3974736e303962d634dacfeb01c8a3f30565a8a5bff193a21a1",
+        "hashes": 2
+      },
+      {
+        "path": "2026/09/ongoing-fmc-exploitation.txt",
+        "sha256": "13db73e44b145300f0823988104054eed6bbeff3d1a5f8e210d941eeedef47c1",
+        "hashes": 0
+      },
+      {
+        "path": "2026/09/uat-11587-targets-gov.txt",
+        "sha256": "60aaa3fadadb4873bcd6f93393ac7c8f75c281ee14e492f99ffaafccb4d2c046",
+        "hashes": 63
+      },
+      {
+        "path": "2026/10/ai-anti-analysis-malware.txt",
+        "sha256": "13a46b522da654f96597e11d4109014743c7fc5cfaf3625d19490fa01deba1e2",
+        "hashes": 11
+      },
+      {
+        "path": "2026/10/nik-c2-new-ai-enabled-framework.txt",
+        "sha256": "d1030b60e9413150df1269b23abd974c68ddaee7e4136130cbec1665f8beae26",
+        "hashes": 8
+      },
+      {
+        "path": "2026/10/uat-11985.txt",
+        "sha256": "e4721d2aa8289b6c43af438458b067ca2b25a186ff4f98a24d91d4be2d37ab57",
+        "hashes": 0
+      },
+      {
+        "path": "2026/10/uat-6275-silent-lynx.txt",
+        "sha256": "33d27f82e9a8ca9b18615404d36dc3cc9aa287f60e30a25a41c9bb1180f745d9",
+        "hashes": 122
+      },
+      {
+        "path": "2026/11/artex-and-beyond.txt",
+        "sha256": "93a34547e6a552cc2fdaf56fdc81b3790d2d4ae4ee6f5fd09dce4cb8a4575042",
+        "hashes": 0
+      },
+      {
+        "path": "2026/11/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing.txt",
+        "sha256": "658c55742954f5b8e4248d306809a102665d97449d95a3cdc1a85d907bf2a271",
+        "hashes": 0
+      },
+      {
+        "path": "2026/12/nemesIIS-exploitation.txt",
+        "sha256": "4aedd3d097f0746bafa21232bc662d4f5dfeba7e5b530020ed147cc0f5cede15",
+        "hashes": 6
+      },
+      {
+        "path": "2026/12/uat-10147.txt",
+        "sha256": "d5895ab5ee08d0a7427d3868759de69da467f31b89fb62f007e6f7c393a66ae6",
+        "hashes": 0
+      }
+    ]
+  }
+]

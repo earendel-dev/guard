@@ -1,0 +1,32 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+base="${XDG_DATA_HOME:-$HOME/.local/share}/guard"
+app=/opt/guard
+receipt=/usr/share/doc/guard/build-receipt.json
+if [[ "${GUARD_PORTABLE_ROOT:-}" == "$HOME/Guard" ]]; then
+    base="$HOME/Guard/workspace"
+    app="$HOME/Guard/program/opt/guard"
+    receipt="$HOME/Guard/program/usr/share/doc/guard/build-receipt.json"
+fi
+[[ -f "$base/managed-updates" && -f "$base/config.json" ]] || exit 0
+[[ ! -e /etc/guard/live-session && ! -e /etc/pressguard/live-session ]] || exit 0
+# Lock before testing the date, including when the desktop closes during a timer run.
+exec 8>"$base/.channel.lock"
+/usr/bin/flock -n 8 || exit 75
+marker="$base/.maintenance-success"
+today=$(date +%F)
+if [[ "${1:-}" == "--if-due" && -f "$marker" && ! -L "$marker" ]] &&
+    [[ $(stat -c %y "$marker") == "$today "* ]]; then exit 0; fi
+/usr/bin/python3 -I -B -c '
+import sys,json
+sys.path.insert(0,sys.argv[2]+"/maintenance")
+import guard_channel
+from pathlib import Path
+p=Path(sys.argv[1])
+cli=Path(sys.argv[2])/"guard-cli"
+pin=json.loads(Path(sys.argv[3]).read_bytes())["sha256"]["guard-cli"]
+sys.exit(guard_channel.run(p,p/"config.json",cli,pin))' "$base" "$app" "$receipt"
+# A busy desktop, failed download or interrupted run must remain eligible.
+[[ ! -L "$marker" ]] || exit 1
+touch -- "$marker"

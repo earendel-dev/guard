@@ -1,0 +1,108 @@
+#!/bin/bash
+# Keep case material local; explicit external storage is required for persistence.
+set -euo pipefail
+umask 077
+export PATH=/usr/bin:/bin
+launcher="$(/usr/bin/readlink -f -- "$0")"
+bundle=/opt/guard
+case "$launcher" in
+  */usr/bin/guard) bundle="${launcher%/usr/bin/guard}/opt/guard" ;;
+esac
+test -x "$bundle/guard" || {
+  echo "Guard package is incomplete: $bundle" >&2
+  exit 1
+}
+if test -e /etc/guard/live-session || test -L /etc/guard/live-session || test -e /etc/pressguard/live-session || test -L /etc/pressguard/live-session; then
+  ulimit -c 0
+  ulimit -H -c 0
+  # Live systems must render even with virtual/unsupported graphics drivers.
+  # These select software drawing; they do not disable WebKit's sandbox.
+  export LIBGL_ALWAYS_SOFTWARE=1 WEBKIT_DISABLE_DMABUF_RENDERER=1 WEBKIT_DISABLE_COMPOSITING_MODE=1
+  # The guard performs all checks before any application workspace is created.
+  base="$(/usr/bin/python3 -I -B /opt/guard/live_workspace.py)"
+  export XDG_DATA_HOME="$base/data" XDG_CONFIG_HOME="$base/settings" XDG_CACHE_HOME="$base/cache"
+  export TMPDIR="$base/tmp" PYTHONDONTWRITEBYTECODE=1 GUARD_VOLATILE_SESSION=1
+  mkdir -p "$TMPDIR"
+else
+  base="$(/usr/bin/python3 -I - "${XDG_DATA_HOME:-$HOME/.local/share}" <<'PY'
+import pathlib,sys
+parent=pathlib.Path(sys.argv[1])
+current,legacy=parent/'guard',parent/'pressguard'
+present=lambda p:p.exists() or p.is_symlink()
+if present(current) and present(legacy):
+    raise SystemExit('Ambiguous current/legacy storage; review without resetting stop state')
+selected=legacy if present(legacy) else current
+if any(p.is_symlink() for p in (selected,*selected.parents)):
+    raise SystemExit('Linked application storage is unsupported')
+if selected.exists() and (not selected.is_dir() or (not (selected/'config.json').exists() and any(selected.iterdir()))):
+    raise SystemExit('Existing application storage has no configuration; preserve it for review')
+print(selected)
+PY
+)"
+fi
+mkdir -p "$base"
+export GUARD_CONFIG="$base/config.json"
+if ! test -f "$GUARD_CONFIG"; then
+/usr/bin/python3 -I - "$GUARD_CONFIG" "$base" "$bundle" <<'PY'
+"""Pin installed distribution components for the current launch."""
+import hashlib,json,os,pathlib,stat,sys,tempfile
+base=pathlib.Path(sys.argv[2])
+
+def system_tool(name):
+    try:
+        path = pathlib.Path('/usr/bin', name).resolve(strict=True)
+        info = path.stat()
+    except OSError:
+        raise SystemExit(f'{name} is missing. Install the runtime dependencies declared by the Guard package.') from None
+    if (not path.is_relative_to('/usr') or not stat.S_ISREG(info.st_mode)
+            or info.st_uid != 0 or info.st_mode & 0o022 or not os.access(path, os.X_OK)):
+        raise SystemExit(f'{name} is not a system-owned executable under /usr.')
+    return path
+
+adb=system_tool('adb')
+python=system_tool('python3')
+script=pathlib.Path(sys.argv[3])/'modules/android_posture/analyze.py'
+digest=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+config={'adb':str(adb),'adb_sha256':digest(adb),'python':str(python),'python_sha256':digest(python),'posture_script':str(script),'posture_sha256':digest(script),'evidence_root':str(base/'cases'),'key_root':str(base/'keys')}
+config['python_sandbox']={'bubblewrap_sha256':digest(system_tool('bwrap')),'prlimit_sha256':digest(system_tool('prlimit'))}
+with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=base, prefix='.guard-config-', delete=False) as output:
+    pending=pathlib.Path(output.name)
+    try:
+        json.dump(config,output)
+        output.flush()
+        os.fsync(output.fileno())
+        try:
+            os.link(pending,sys.argv[1],follow_symlinks=False)
+        except FileExistsError:
+            pass
+    finally:
+        pending.unlink()
+PY
+fi
+mkdir -p "$base/cases" "$base/keys"
+/usr/bin/python3 -I - "$GUARD_CONFIG" <<'PY'
+"""Reject an older Linux baseline rather than silently disabling analyzer isolation."""
+import json,pathlib,sys
+config=json.loads(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'))
+if not isinstance(config.get('python_sandbox'),dict):
+    raise SystemExit('Linux sandbox baseline missing. Verify the installed helpers and explicitly update the operator configuration; no automatic trust enrollment.')
+PY
+if [[ -z "${GUARD_VOLATILE_SESSION:-}" && -f "$base/managed-updates" ]]; then
+  export GUARD_REQUIRE_MODULES=1
+  # Fallback for distributions without a running systemd user manager.
+  if ! /usr/bin/systemctl --user is-active --quiet guard-maintenance.timer 2>/dev/null; then
+    "$bundle/guard-maintain" --if-due >/dev/null 2>&1 || :
+  fi
+  exec 9>"$base/.guard-maintenance.lock"
+  /usr/bin/flock --shared --wait 30 9
+  if [[ -e "$base/signed-application-updates/selected/state.json" ]]; then
+    export GUARD_APPLICATION_UPDATE_ROOT="$base/signed-application-updates"
+    export GUARD_APPLICATION_TRUST_KEY="$bundle/publisher.pub"
+  fi
+fi
+if [[ -z "${GUARD_VOLATILE_SESSION:-}" && -n "${GUARD_APPLICATION_UPDATE_ROOT:-}${GUARD_APPLICATION_TRUST_KEY:-}" ]]; then
+  exec "$bundle/guard-cli" -command launch-selected-application \
+    -update-root "${GUARD_APPLICATION_UPDATE_ROOT:?Set the private application update directory}" \
+    -trust-key "${GUARD_APPLICATION_TRUST_KEY:?Set the reviewed application publisher key file}"
+fi
+exec "$bundle/guard" "$@"

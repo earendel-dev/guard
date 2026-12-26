@@ -1,0 +1,1006 @@
+{
+  "schema": 1,
+  "revision": "2026-11-27.1",
+  "reviewed_on": "2026-11-27",
+  "claim": "RESEARCH_AND_TRACEABILITY_ONLY",
+  "certification_claim": false,
+  "limitations": [
+    "All applicability and project mappings are engineering interpretations, not certification, legal advice or a complete compliance audit.",
+    "Public source/catalog review is not full normative-text review. Null publication dates and unavailable sources stay explicit.",
+    "Evidence references identify relevant checks; this registry does not run them or assert they passed for the current revision."
+  ],
+  "records": [
+    {
+      "id": "nist-sp800-101r1",
+      "title": "Mobile device forensic process",
+      "version": "SP 800-101 Rev. 1",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/sp/800/101/r1/final"
+      ],
+      "publication_date": "2014-05",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Public scope: validation, preservation, acquisition, examination, analysis and reporting"
+      ],
+      "requirements": [
+        "R03",
+        "R07",
+        "R08",
+        "R09",
+        "R30",
+        "R39"
+      ],
+      "verification_method": "Check exact original-byte recovery, immutable acquisition policy, explicit missing data and preserved reports; independent device/corpus validation remains required.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        },
+        {
+          "path": "core/policy/policy_test.go",
+          "symbol": "TestAllOperations"
+        },
+        {
+          "path": "core/policy/policy_test.go",
+          "symbol": "TestDestructiveOperations"
+        }
+      ],
+      "known_deviations": [
+        "Rootless metadata and bounded saved backups do not acquire full physical storage.",
+        "Limited physical device coverage. No physical Apple validation."
+      ]
+    },
+    {
+      "id": "nist-sp800-86",
+      "title": "Forensics in incident response",
+      "version": "SP 800-86",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/sp/800/86/final"
+      ],
+      "publication_date": "2006-08",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Public scope: collection, examination, analysis and reporting across files, OS, network and application data"
+      ],
+      "requirements": [
+        "R09",
+        "R27",
+        "R29",
+        "R30"
+      ],
+      "verification_method": "Recheck complete encrypted inventories, audit continuity and passive full reports; document provenance and uncertainty.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        },
+        {
+          "path": "core/reporting/reporting_test.go",
+          "symbol": "TestReportStoredOnceInSignedVault"
+        }
+      ],
+      "known_deviations": [
+        "No independent laboratory review or legal admissibility finding.",
+        "Full host/network acquisition and operational response procedures remain incomplete."
+      ]
+    },
+    {
+      "id": "nist-sp800-218",
+      "title": "Secure software development",
+      "version": "SSDF 1.1 / SP 800-218",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/sp/800/218/final"
+      ],
+      "publication_date": "2022-02-03",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "PO: prepare organization",
+        "PS: protect software",
+        "PW: produce well-secured software",
+        "RV: respond to vulnerabilities"
+      ],
+      "requirements": [
+        "R35",
+        "R36",
+        "R37",
+        "R38",
+        "R40"
+      ],
+      "verification_method": "Inspect pinned workflows/dependencies, negative security tests, secret checks and release provenance; this is a practice-family mapping, not an audited control assessment.",
+      "evidence": [
+        {
+          "path": "tools/check_repository.py",
+          "symbol": "main"
+        },
+        {
+          "path": "core/updates/updates_test.go",
+          "symbol": "TestVerification"
+        }
+      ],
+      "known_deviations": [
+        "Independent review, full critical branch assurance and organizational vulnerability-response acceptance remain open."
+      ]
+    },
+    {
+      "id": "nist-sp800-193",
+      "title": "Platform firmware resilience",
+      "version": "SP 800-193",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/sp/800/193/final"
+      ],
+      "publication_date": "2018-05-04",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "REFERENCE",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Public scope: protection, detection and recovery rooted in platform hardware/firmware"
+      ],
+      "requirements": [
+        "R16",
+        "R17",
+        "R25",
+        "R47"
+      ],
+      "verification_method": "Distinguish observed application file integrity from independently anchored firmware trust; inspect exported trust limitations.",
+      "evidence": [
+        {
+          "path": "core/guard/guard_test.go",
+          "symbol": "TestTamperLatch"
+        },
+        {
+          "path": "core/investigation/runtime_integrity_test.go",
+          "symbol": "TestLiveTamperPreservesPartialCaseAndBlocksSubsequentWorkAfterRestoration"
+        }
+      ],
+      "known_deviations": [
+        "No measured-boot verifier, firmware attestation or authorized firmware recovery is implemented.",
+        "guard never flashes, repairs or resets a device."
+      ]
+    },
+    {
+      "id": "iso27037",
+      "title": "Digital evidence identification and preservation",
+      "version": "ISO/IEC 27037:2012",
+      "official_sources": [
+        "https://www.iso.org/standard/44381.html"
+      ],
+      "publication_date": "2012-10",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "CATALOG_ONLY",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Identification, collection, acquisition and preservation (catalog scope, not verified clause IDs)"
+      ],
+      "requirements": [
+        "R09",
+        "R30"
+      ],
+      "verification_method": "Use the linked fixtures and assurance records as project evidence; obtain licensed current text and a qualified clause review before any compliance claim.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        }
+      ],
+      "known_deviations": [
+        "Licensed normative clauses were not reviewed; no clause-level compliance is asserted.",
+        "Independent chain-of-custody/competence assessment remains open."
+      ]
+    },
+    {
+      "id": "iso27041",
+      "title": "Suitability of investigative methods",
+      "version": "ISO/IEC 27041:2015",
+      "official_sources": [
+        "https://www.iso.org/standard/44405.html"
+      ],
+      "publication_date": "2015-06",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "CATALOG_ONLY",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Requirements, validation and suitability of investigative methods (catalog scope, not verified clause IDs)"
+      ],
+      "requirements": [
+        "R35",
+        "R38",
+        "R40"
+      ],
+      "verification_method": "Use the linked fixtures and assurance records as project evidence; obtain licensed current text and a qualified clause review before any compliance claim.",
+      "evidence": [
+        {
+          "path": "core/investigation/import_ios_linux_test.go",
+          "symbol": "TestIOSBackupActualImportPreservationAndReplay"
+        }
+      ],
+      "known_deviations": [
+        "Public catalog/abstract only; licensed normative text and independent method qualification remain open."
+      ]
+    },
+    {
+      "id": "iso27042",
+      "title": "Digital evidence analysis and interpretation",
+      "version": "ISO/IEC 27042:2015",
+      "official_sources": [
+        "https://www.iso.org/standard/44406.html"
+      ],
+      "publication_date": "2015-06",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "CATALOG_ONLY",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Continuity, validity, reproducibility and interpretation (catalog scope, not verified clause IDs)"
+      ],
+      "requirements": [
+        "R29",
+        "R31",
+        "R39"
+      ],
+      "verification_method": "Use the linked fixtures and assurance records as project evidence; obtain licensed current text and a qualified clause review before any compliance claim.",
+      "evidence": [
+        {
+          "path": "core/investigation/finding_assessment_test.go",
+          "symbol": "TestFindingAssessmentRequiresBothOriginalAndProvenance"
+        }
+      ],
+      "known_deviations": [
+        "Public catalog/abstract only; no full normative-clause review.",
+        "Artifact binding requires separate qualified forensic interpretation."
+      ]
+    },
+    {
+      "id": "iso27043",
+      "title": "Incident investigation principles",
+      "version": "ISO/IEC 27043:2015",
+      "official_sources": [
+        "https://www.iso.org/standard/44407.html"
+      ],
+      "publication_date": "2015-03",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "CATALOG_ONLY",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Preparation, investigation process and closure (catalog scope, not verified clause IDs)"
+      ],
+      "requirements": [
+        "R01",
+        "R04",
+        "R41"
+      ],
+      "verification_method": "Use the linked fixtures and assurance records as project evidence; obtain licensed current text and a qualified clause review before any compliance claim.",
+      "evidence": [
+        {
+          "path": "knowledge/TEST_ASSURANCE_FRAMEWORK.md",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "Public catalog/abstract only; independent process and examiner qualification remain open."
+      ]
+    },
+    {
+      "id": "owasp-asvs",
+      "title": "Application security verification",
+      "version": "ASVS 5.0.0",
+      "official_sources": [
+        "https://asvs.owasp.org/"
+      ],
+      "publication_date": "2025-05-30",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "v5.0.0-1.2.5: operating-system command injection boundary",
+        "Selected encoding, validation, cryptography and file-handling topics; full control selection pending"
+      ],
+      "requirements": [
+        "R03",
+        "R19",
+        "R28",
+        "R31",
+        "R35"
+      ],
+      "verification_method": "Verify literal device commands and passive rendering of evidence in the complete report. Require a separate full applicability/control audit before selecting a verification level.",
+      "evidence": [
+        {
+          "path": "core/policy/policy_test.go",
+          "symbol": "TestAllOperations"
+        },
+        {
+          "path": "core/policy/policy_test.go",
+          "symbol": "TestDestructiveOperations"
+        },
+        {
+          "path": "ui/e2e/reports.spec.ts",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "This is a local desktop application, not a generic authenticated web service.",
+        "No ASVS level or complete control assessment is claimed."
+      ]
+    },
+    {
+      "id": "owasp-masvs",
+      "title": "Mobile application security reference",
+      "version": "MASVS 2.1.0",
+      "official_sources": [
+        "https://mas.owasp.org/MASVS/",
+        "https://mas.owasp.org/news/2024/01/18/masvs-v210-release--masvs-privacy/"
+      ],
+      "publication_date": "2024-01-18",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "REFERENCE",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "MASVS-STORAGE",
+        "MASVS-CRYPTO",
+        "MASVS-NETWORK",
+        "MASVS-PLATFORM",
+        "MASVS-PRIVACY"
+      ],
+      "requirements": [
+        "R07",
+        "R08",
+        "R13",
+        "R47"
+      ],
+      "verification_method": "Review which mobile-app properties can actually be observed without installing or modifying an app; retain unavailable checks explicitly.",
+      "evidence": [
+        {
+          "path": "tests/test_posture.py",
+          "symbol": "test_missing"
+        }
+      ],
+      "known_deviations": [
+        "guard installs no mobile companion and is not a MASVS assessment suite.",
+        "APK signatures, binary behavior, all application data and full platform coverage are unavailable."
+      ]
+    },
+    {
+      "id": "slsa",
+      "title": "Software source and build provenance",
+      "version": "SLSA 1.2",
+      "official_sources": [
+        "https://slsa.dev/spec/v1.2/",
+        "https://slsa.dev/blog/2025/11/announce-slsa-v1.2"
+      ],
+      "publication_date": "2025-11-24",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Build track: producing, distributing and verifying artifacts",
+        "Source track: authoring/review and source provenance"
+      ],
+      "requirements": [
+        "R36",
+        "R37",
+        "R43",
+        "R45"
+      ],
+      "verification_method": "Inspect pinned workflow revisions, component hashes, release source identity and verification records; separately validate builder isolation and authenticated provenance.",
+      "evidence": [
+        {
+          "path": "tools/check_repository.py",
+          "symbol": "main"
+        }
+      ],
+      "known_deviations": [
+        "Local signatures and hashes alone establish no SLSA level.",
+        "Independent builder provenance, reproducibility and complete dependency attestation remain release gates."
+      ]
+    },
+    {
+      "id": "tuf",
+      "title": "Authenticated update metadata",
+      "version": "TUF specification 1.0.37",
+      "official_sources": [
+        "https://theupdateframework.github.io/specification/latest/",
+        "https://github.com/theupdateframework/specification/releases/tag/v1.0.37"
+      ],
+      "publication_date": "2026-10-08",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Root, timestamp, snapshot and targets roles",
+        "Version/expiry/length/hash and rollback/freeze considerations"
+      ],
+      "requirements": [
+        "R14",
+        "R15",
+        "R26",
+        "R37"
+      ],
+      "verification_method": "Test signed payload verification, expiry, persistent sequence rollback, crash recovery and active-source leases; assess missing role/key lifecycle separately.",
+      "evidence": [
+        {
+          "path": "core/updates/updates_test.go",
+          "symbol": "TestVerification"
+        },
+        {
+          "path": "core/updates/store_test.go",
+          "symbol": "TestStoreRestartRollbackAndTamper"
+        },
+        {
+          "path": "core/updates/usage_test.go",
+          "symbol": "TestActiveSourceBlocksActivationAcrossStores"
+        }
+      ],
+      "known_deviations": [
+        "The current signed-data store is not a TUF client.",
+        "Threshold roles, root rotation, delegation and independent rollback anchoring are not implemented."
+      ]
+    },
+    {
+      "id": "cis-ubuntu24",
+      "title": "Ubuntu host-hardening benchmark",
+      "version": "Ubuntu Linux 24.04 LTS benchmark 2.0.0",
+      "official_sources": [
+        "https://www.cisecurity.org/benchmark/ubuntu_linux",
+        "https://www.cisecurity.org/insights/blog/cis-benchmarks-june-2026-update"
+      ],
+      "publication_date": null,
+      "publication_note": "Exact release date not verified. Version 2.0.0 is listed in the June 2026 publisher update and current catalog.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "CATALOG_ONLY",
+      "applicability": "DEPLOYMENT_DEPENDENT",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Catalog scope: host hardening; exact benchmark recommendation IDs pending licensed/profile review"
+      ],
+      "requirements": [
+        "R06",
+        "R16",
+        "R25",
+        "R45"
+      ],
+      "verification_method": "Select the installed desktop/server profile, review read-only evidence, then run an approved benchmark audit in the actual target environment.",
+      "evidence": [
+        {
+          "path": "knowledge/LINUX_SECURITY_BASELINE.md",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "Only public release/catalog metadata was reviewed; no CIS score or full profile audit.",
+        "The June announcement does not establish the exact publication day; no hardening commands run automatically."
+      ]
+    },
+    {
+      "id": "android-security",
+      "title": "Android platform security reference",
+      "version": "Living overview observed 2026-09-30",
+      "official_sources": [
+        "https://source.android.com/docs/security"
+      ],
+      "publication_date": "2026-09-30",
+      "publication_note": "Page last-updated date, not a fixed standard publication date.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Security model, available features, bulletins and validation topics"
+      ],
+      "requirements": [
+        "R07",
+        "R13",
+        "R33"
+      ],
+      "verification_method": "Retain observed patch/boot properties without turning metadata into firmware or exploit attestation.",
+      "evidence": [
+        {
+          "path": "tests/test_posture.py",
+          "symbol": "test_old_patch_is_a_posture_warning"
+        }
+      ],
+      "known_deviations": [
+        "No complete current-bulletin/CVE-to-device mapping.",
+        "The attempted November 2026 bulletin endpoint returned 404; no freshness claim inferred from it."
+      ]
+    },
+    {
+      "id": "android-adb",
+      "title": "Device transport and privileged read boundary",
+      "version": "Living ADB guide observed 2026-09-25",
+      "official_sources": [
+        "https://developer.android.com/tools/adb"
+      ],
+      "publication_date": "2026-09-25",
+      "publication_note": "Page last-updated date; the executable is independently pinned by configuration.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "ADB client/server and USB authorization",
+        "Only the product immutable read allowlist; upstream install/reset examples are outside authorization"
+      ],
+      "requirements": [
+        "R03",
+        "R05",
+        "R07"
+      ],
+      "verification_method": "Exercise every literal approved read operation and reject unknown/destructive operation identifiers and invalid serials.",
+      "evidence": [
+        {
+          "path": "core/policy/policy_test.go",
+          "symbol": "TestAllOperations"
+        },
+        {
+          "path": "core/policy/policy_test.go",
+          "symbol": "TestDestructiveOperations"
+        },
+        {
+          "path": "core/policy/policy_test.go",
+          "symbol": "FuzzPolicy"
+        }
+      ],
+      "known_deviations": [
+        "ADB read operations may generate OS logs; absolute absence of physical writes cannot be promised.",
+        "Transport availability is device/version-specific."
+      ]
+    },
+    {
+      "id": "android-cdd16",
+      "title": "Android compatibility reference",
+      "version": "Android 16 CDD",
+      "official_sources": [
+        "https://source.android.com/docs/compatibility/16/android-16-cdd"
+      ],
+      "publication_date": "2025-12-02",
+      "publication_note": "Edition/page update observed on the official page, not a qualification date.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "REFERENCE",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Security-model and compatibility topics (device implementer requirements)",
+        "CTS/CTS Verifier are independent device qualification, not guard checks"
+      ],
+      "requirements": [
+        "R07",
+        "R13",
+        "R47"
+      ],
+      "verification_method": "Compare observed device/version capabilities with the matching edition; never infer CTS conformance from rootless metadata.",
+      "evidence": [
+        {
+          "path": "knowledge/DEVICE_COMPATIBILITY.md",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "No CTS run or Android 16 hardware qualification.",
+        "These editions are reference material only."
+      ]
+    },
+    {
+      "id": "android-cdd17",
+      "title": "Android compatibility reference",
+      "version": "Android 17 CDD",
+      "official_sources": [
+        "https://source.android.com/docs/compatibility/17/android-17-cdd"
+      ],
+      "publication_date": "2026-08-31",
+      "publication_note": "Edition/page update observed on the official page, not a qualification date.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "REFERENCE",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Security-model and compatibility topics (device implementer requirements)",
+        "CTS/CTS Verifier are independent device qualification, not guard checks"
+      ],
+      "requirements": [
+        "R07",
+        "R13",
+        "R47"
+      ],
+      "verification_method": "Compare observed device/version capabilities with the matching edition; never infer CTS conformance from rootless metadata.",
+      "evidence": [
+        {
+          "path": "knowledge/DEVICE_COMPATIBILITY.md",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "No CTS run or Android 17 hardware qualification.",
+        "These editions are reference material only."
+      ]
+    },
+    {
+      "id": "apple-platform-security",
+      "title": "Apple platform security reference",
+      "version": "Living guide; exact current edition NOT_VERIFIED",
+      "official_sources": [
+        "https://support.apple.com/guide/security/welcome/web"
+      ],
+      "publication_date": null,
+      "publication_note": "Publication date and current guide edition were not verified because the official endpoint was rate-limited.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "SOURCE_UNAVAILABLE",
+      "applicability": "LIMITED",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Backup encryption, hardware protection and restricted acquisition (edition review pending)"
+      ],
+      "requirements": [
+        "R08",
+        "R09",
+        "R47"
+      ],
+      "verification_method": "Use authenticated backup preservation/missing-file fixtures; obtain the current platform guide before version-specific claims.",
+      "evidence": [
+        {
+          "path": "core/investigation/import_ios_linux_test.go",
+          "symbol": "TestIOSBackupActualImportPreservationAndReplay"
+        }
+      ],
+      "known_deviations": [
+        "Guide request was rate-limited (HTTP 429); no full edition/content review claimed.",
+        "No physical Apple validation, backup decryption or full filesystem access."
+      ]
+    },
+    {
+      "id": "fips197",
+      "title": "AES encryption reference",
+      "version": "FIPS 197, editorial update 2023",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/fips/197/final"
+      ],
+      "publication_date": "2023-05-09",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "DEPLOYMENT_DEPENDENT",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "AES-256 primitive"
+      ],
+      "requirements": [
+        "R30",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "verification_method": "Check encrypted case round trips, tamper rejection, complete inventory signatures and separate owner-key recovery; commission a specific crypto/parameter/module review for regulated deployments.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        }
+      ],
+      "known_deviations": [
+        "Uses Go library cryptography, not a project-level cryptographic-module validation."
+      ]
+    },
+    {
+      "id": "sp800-38d",
+      "title": "Authenticated encryption reference",
+      "version": "SP 800-38D",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/sp/800/38/d/final"
+      ],
+      "publication_date": "2007-11",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "DEPLOYMENT_DEPENDENT",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "GCM authenticated encryption and nonce/tag handling"
+      ],
+      "requirements": [
+        "R30",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "verification_method": "Check encrypted case round trips, tamper rejection, complete inventory signatures and separate owner-key recovery; commission a specific crypto/parameter/module review for regulated deployments.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        }
+      ],
+      "known_deviations": [
+        "Publication has a revision-planning notice; re-review before a cryptographic acceptance claim."
+      ]
+    },
+    {
+      "id": "fips180-4",
+      "title": "Hashing reference",
+      "version": "FIPS 180-4, August 2015 update",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+      ],
+      "publication_date": "2015-08",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "DEPLOYMENT_DEPENDENT",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "SHA-256 integrity records"
+      ],
+      "requirements": [
+        "R30",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "verification_method": "Check encrypted case round trips, tamper rejection, complete inventory signatures and separate owner-key recovery; commission a specific crypto/parameter/module review for regulated deployments.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        }
+      ],
+      "known_deviations": [
+        "A digest alone does not authenticate the source publisher; revision planning is noted by NIST."
+      ]
+    },
+    {
+      "id": "fips186-5",
+      "title": "Digital signature reference",
+      "version": "FIPS 186-5",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/fips/186-5/final"
+      ],
+      "publication_date": "2023-02-03",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "DEPLOYMENT_DEPENDENT",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Signature identity and verification; full algorithm/parameter mapping pending"
+      ],
+      "requirements": [
+        "R30",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "verification_method": "Check encrypted case round trips, tamper rejection, complete inventory signatures and separate owner-key recovery; commission a specific crypto/parameter/module review for regulated deployments.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        }
+      ],
+      "known_deviations": [
+        "No DSS or FIPS conformance claim from using Ed25519.",
+        "Current NIST errata and exact implementation/parameter applicability need a separate review."
+      ]
+    },
+    {
+      "id": "fips140-3",
+      "title": "Cryptographic module validation boundary",
+      "version": "FIPS 140-3",
+      "official_sources": [
+        "https://csrc.nist.gov/pubs/fips/140-3/final"
+      ],
+      "publication_date": "2019-03-22",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "DEPLOYMENT_DEPENDENT",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Module validation and approved operating environments"
+      ],
+      "requirements": [
+        "R30",
+        "R35",
+        "R36",
+        "R37"
+      ],
+      "verification_method": "Check encrypted case round trips, tamper rejection, complete inventory signatures and separate owner-key recovery; commission a specific crypto/parameter/module review for regulated deployments.",
+      "evidence": [
+        {
+          "path": "core/vault/vault_test.go",
+          "symbol": "TestRoundTrip"
+        },
+        {
+          "path": "core/vault/recovery_test.go",
+          "symbol": "TestOwnerRecovery"
+        }
+      ],
+      "known_deviations": [
+        "No project CMVP certificate or approved validated deployment configuration is claimed.",
+        "Selecting a named AES/hash/signature algorithm is not module certification."
+      ]
+    },
+    {
+      "id": "gost-applicability",
+      "title": "Jurisdiction-dependent signature requirements",
+      "version": "Candidate GOST R 34.10-2012; deployment applicability NOT_DETERMINED",
+      "official_sources": [
+        "https://protect.gost.ru/gost/details/dc779444-7842-4f63-badd-db1a2ba90eb1"
+      ],
+      "publication_date": "2012-08-07",
+      "publication_note": "Official catalog order date 2012-08-07; effective date separately listed as 2013-01-01.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "CATALOG_ONLY",
+      "applicability": "DEPLOYMENT_DEPENDENT",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Public national catalog: signature generation/verification; effective 2013-01-01",
+        "Applicable GOST hash/cipher/module standards require separate jurisdiction-specific selection"
+      ],
+      "requirements": [
+        "R34",
+        "R36",
+        "R47"
+      ],
+      "verification_method": "Record the deployment jurisdiction and required validated implementation before selecting any regulated cryptographic profile.",
+      "evidence": [
+        {
+          "path": "knowledge/KNOWN_LIMITATIONS.md",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "No GOST algorithms/certified provider or legal applicability determination is implemented.",
+        "Catalog metadata is not a legal opinion or a complete normative-text review."
+      ]
+    },
+    {
+      "id": "cisa-mobile-guidance",
+      "title": "High-risk mobile communications guidance",
+      "version": "Guidance dated 2024-12-18",
+      "official_sources": [
+        "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf",
+        "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3c80f8b"
+      ],
+      "publication_date": "2024-12-18",
+      "publication_note": "Publisher catalog date; precision is retained, not invented.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "REFERENCE",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Public high-risk communications and interception guidance",
+        "Operational safety and separate trusted channels"
+      ],
+      "requirements": [
+        "R04",
+        "R05",
+        "R33"
+      ],
+      "verification_method": "Review safety disclosures and communicate unavailable network/baseband coverage; independently assess the current deployment threat model.",
+      "evidence": [
+        {
+          "path": "knowledge/HIGH_RISK_USER_SAFETY.md",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "No carrier/baseband interception detector or proof of private communications.",
+        "Public guidance is not complete coverage of advanced surveillance."
+      ]
+    },
+    {
+      "id": "apple-threat-guidance",
+      "title": "Apple threat-notification verification",
+      "version": "Support article 102174; observed publication 2026-08-13",
+      "official_sources": [
+        "https://support.apple.com/en-us/102174"
+      ],
+      "publication_date": "2026-08-13",
+      "publication_note": "Observed support-page publication date; living guidance can change after review.",
+      "reviewed_on": "2026-11-27",
+      "review_level": "PUBLIC_SCOPE_REVIEW",
+      "applicability": "REFERENCE",
+      "project_status": "PARTIAL",
+      "certification_claim": false,
+      "applicable_topics": [
+        "Independent account.apple.com notification verification",
+        "Consider supported Lockdown Mode and qualified assistance"
+      ],
+      "requirements": [
+        "R04",
+        "R08",
+        "R33"
+      ],
+      "verification_method": "Inspect four-language saved-backup guidance; never collect Apple credentials or change device settings.",
+      "evidence": [
+        {
+          "path": "ui/e2e/ios-backup.spec.ts",
+          "symbol": ""
+        }
+      ],
+      "known_deviations": [
+        "No account login or independent threat-notification retrieval occurs in guard.",
+        "No notification or IOC match cannot establish a safe device."
+      ]
+    }
+  ]
+}
